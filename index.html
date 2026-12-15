@@ -149,6 +149,8 @@
       <a href="#modelo-08"><span class="dot" style="background:#111" aria-hidden="true"></span>COMET-08</a>
       <a href="#modelo-09"><span class="dot" style="background:#111" aria-hidden="true"></span>PUENTE-09</a>
       <a href="#modelo-10"><span class="dot" style="background:#111" aria-hidden="true"></span>LAVA-10</a>
+      <a href="#modelo-11"><span class="dot" style="background:#111" aria-hidden="true"></span>COBRE-11</a>
+      <a href="#modelo-12"><span class="dot" style="background:#111" aria-hidden="true"></span>ESMERALDA-12</a>
     </nav>
   </header>
 
@@ -250,6 +252,26 @@
         </div>
         <h2>LAVA-10</h2>
         <p>Lifestyle / Futurista — rojo lava, amarillo y cobalto, con luces integradas.</p>
+      </a>
+    </article>
+
+    <article class="modelo">
+      <a href="#modelo-11" aria-label="Ver la ficha completa del COBRE-11">
+        <div class="lienzo">
+          <img src="img/foto-89-b80fd45cb4.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
+        </div>
+        <h2>COBRE-11</h2>
+        <p>Lifestyle / Futurista — cobre y ámbar, con circuitos turquesa luminosos y detalles dorados.</p>
+      </a>
+    </article>
+
+    <article class="modelo">
+      <a href="#modelo-12" aria-label="Ver la ficha completa del ESMERALDA-12">
+        <div class="lienzo">
+          <img src="img/foto-94-f1a75eb625.svg" alt="ESMERALDA-12 en blanco hielo y verde esmeralda, vista lateral">
+        </div>
+        <h2>ESMERALDA-12</h2>
+        <p>Lifestyle / Futurista — blanco hielo y plata, con verde esmeralda, dorado champán y hélice lateral.</p>
       </a>
     </article>
   </section>
@@ -526,6 +548,60 @@
       </div>
     </div>
   </section>
+
+  <section class="ficha" id="modelo-11" aria-label="Ficha del COBRE-11">
+    <nav class="thumbs" aria-label="Vistas de este color"></nav>
+    <div>
+      <button class="stage" type="button" aria-label="Foto principal del COBRE-11. Toca para ver la siguiente vista">
+        <img class="main-img" src="img/foto-89-b80fd45cb4.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
+        <span class="counter">1 / 5</span>
+        <span class="arrows">
+          <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del COBRE-11">←</span>
+          <span class="arrow next" role="button" tabindex="0" aria-label="Vista siguiente del COBRE-11">→</span>
+        </span>
+      </button>
+      <p class="caption">Cobre y ámbar — vista lateral</p>
+    </div>
+    <div class="info">
+      <h2 class="title">COBRE-11</h2>
+      <p class="subtitle">Lifestyle / Futurista</p>
+      <div class="desc">
+        <p>Zapatilla de concepto en cobre y naranja ámbar, con circuitos turquesa luminosos por dentro y detalles dorados. Diseño original de Deportivas del futuro, pensado para destacar en la calle y en la pista.</p>
+        <p>Es un boceto de la marca: una idea de cómo podría verse la zapatilla del futuro.</p>
+      </div>
+      <div class="colors">
+        <h3 class="colors-title">Color: <span class="color-name">Cobre y ámbar</span></h3>
+        <div class="swatches" role="group" aria-label="Color del COBRE-11"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ficha" id="modelo-12" aria-label="Ficha del ESMERALDA-12">
+    <nav class="thumbs" aria-label="Vistas de este color"></nav>
+    <div>
+      <button class="stage" type="button" aria-label="Foto principal del ESMERALDA-12. Toca para ver la siguiente vista">
+        <img class="main-img" src="img/foto-94-f1a75eb625.svg" alt="ESMERALDA-12 en blanco hielo y esmeralda, vista lateral">
+        <span class="counter">1 / 5</span>
+        <span class="arrows">
+          <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del ESMERALDA-12">←</span>
+          <span class="arrow next" role="button" tabindex="0" aria-label="Vista siguiente del ESMERALDA-12">→</span>
+        </span>
+      </button>
+      <p class="caption">Blanco hielo y esmeralda — vista lateral</p>
+    </div>
+    <div class="info">
+      <h2 class="title">ESMERALDA-12</h2>
+      <p class="subtitle">Lifestyle / Futurista</p>
+      <div class="desc">
+        <p>Zapatilla de concepto en blanco hielo y plata, con verde esmeralda, dorado champán, circuitos verdes y hélice lateral. Diseño original de Deportivas del futuro, pensado para destacar en la calle y en la pista.</p>
+        <p>Es un boceto de la marca: una idea de cómo podría verse la zapatilla del futuro.</p>
+      </div>
+      <div class="colors">
+        <h3 class="colors-title">Color: <span class="color-name">Blanco hielo y esmeralda</span></h3>
+        <div class="swatches" role="group" aria-label="Color del ESMERALDA-12"></div>
+      </div>
+    </div>
+  </section>
 </main>
 <script>
 function view(src,label){return{src:src,label:label};}
@@ -699,6 +775,26 @@ var modelo10=[
  ]}
 ];
 initModel('modelo-10','LAVA-10',modelo10);
+var modelo11=[
+ {name:'Cobre y ámbar',dot:'#111',views:[
+   view('img/foto-89-b80fd45cb4.svg','Vista lateral'),
+   view('img/foto-90-3d7b3c83f9.svg','El otro lado'),
+   view('img/foto-91-4cc46caa19.svg','Vista trasera'),
+   view('img/foto-92-b734e362fa.svg','El par, vista frontal'),
+   view('img/foto-93-e5dada53d8.svg','Boceto del concepto')
+ ]}
+];
+initModel('modelo-11','COBRE-11',modelo11);
+var modelo12=[
+ {name:'Blanco hielo y esmeralda',dot:'#111',views:[
+   view('img/foto-94-f1a75eb625.svg','Vista lateral'),
+   view('img/foto-95-a108646742.svg','El otro lado'),
+   view('img/foto-96-06e82fed20.svg','Vista trasera'),
+   view('img/foto-97-5c2c9003e8.svg','El par, vista frontal'),
+   view('img/foto-98-ea2edb982f.svg','Boceto del concepto')
+ ]}
+];
+initModel('modelo-12','ESMERALDA-12',modelo12);
 </script>
 </body>
 </html>
