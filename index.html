@@ -138,7 +138,8 @@
 <main>
   <header class="topbar">
     <h1><span class="banner"><img src="img/foto-01-d583d4133a.svg" alt="Deportivas del futuro" width="2736" height="912"></span></h1>
-    <nav class="menu" aria-label="Modelos">      <a href="#modelo-10"><span class="dot" style="background:#111" aria-hidden="true"></span>LAVA-10</a>
+    <nav class="menu" aria-label="Modelos">      <a href="#modelo-13"><span class="dot" style="background:linear-gradient(135deg,#ff6a00 55%,#1479ff 55%)" aria-hidden="true"></span>REACTOR-13</a>
+      <a href="#modelo-10"><span class="dot" style="background:#111" aria-hidden="true"></span>LAVA-10</a>
       <a href="#modelo-11"><span class="dot" style="background:#111" aria-hidden="true"></span>COBRE-11</a>
       <a href="#modelo-12"><span class="dot" style="background:#111" aria-hidden="true"></span>ESMERALDA-12</a>
       <a class="m1" href="#modelo-01"><span class="dot dot1" aria-hidden="true"></span>ARMED-01</a>
@@ -154,6 +155,16 @@
   </header>
 
   <section class="rejilla" aria-label="Modelos">
+    <article class="modelo">
+      <a href="#modelo-13" aria-label="Ver la ficha completa del REACTOR-13">
+        <div class="lienzo">
+          <img src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo con reactor azul y muelles traseros, vista lateral">
+        </div>
+        <h2>REACTOR-13</h2>
+        <p>Lifestyle / Futurista — naranja y amarillo, con reactor luminoso y muelles traseros.</p>
+      </a>
+    </article>
+
     <article class="modelo">
       <a href="#modelo-10" aria-label="Ver la ficha completa del LAVA-10">
         <div class="lienzo">
@@ -274,6 +285,33 @@
       </a>
     </article>
 
+  </section>
+
+  <section class="ficha" id="modelo-13" aria-label="Ficha del REACTOR-13">
+    <nav class="thumbs" aria-label="Vistas de este color"></nav>
+    <div>
+      <button class="stage" type="button" aria-label="Foto principal del REACTOR-13. Toca para ver la siguiente vista">
+        <img class="main-img" src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo, vista lateral">
+        <span class="counter">1 / 5</span>
+        <span class="arrows">
+          <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del REACTOR-13">←</span>
+          <span class="arrow next" role="button" tabindex="0" aria-label="Vista siguiente del REACTOR-13">→</span>
+        </span>
+      </button>
+      <p class="caption">Naranja y amarillo — vista lateral</p>
+    </div>
+    <div class="info">
+      <h2 class="title">REACTOR-13</h2>
+      <p class="subtitle">Lifestyle / Futurista</p>
+      <div class="desc">
+        <p>Zapatilla de concepto en naranja y amarillo, con picos angulares, reactor circular luminoso en el talón, luces azules y muelles traseros. Diseño original de Deportivas del futuro, pensado para destacar en la calle y en la pista.</p>
+        <p>Es un boceto de la marca: una idea de cómo podría verse la zapatilla del futuro.</p>
+      </div>
+      <div class="colors">
+        <h3 class="colors-title">Color: <span class="color-name">Naranja y amarillo</span></h3>
+        <div class="swatches" role="group" aria-label="Color del REACTOR-13"></div>
+      </div>
+    </div>
   </section>
 
   <section class="ficha" id="modelo-01" aria-label="Ficha del ARMED-01">
@@ -795,6 +833,17 @@ var modelo12=[
  ]}
 ];
 initModel('modelo-12','ESMERALDA-12',modelo12);
+var modelo13=[
+ {name:'Naranja y amarillo',dot:'linear-gradient(135deg,#ff6a00 55%,#1479ff 55%)',views:[
+   view('img/foto-102-58475d38e7.svg','Vista lateral'),
+   view('img/foto-103-08b3b3218e.svg','El otro lado'),
+   view('img/foto-104-f39f7da106.svg','Vista trasera'),
+   view('img/foto-105-1decdd7bbd.svg','El par, vista frontal'),
+   view('img/foto-106-914b24f229.svg','Boceto del concepto')
+ ]}
+];
+initModel('modelo-13','REACTOR-13',modelo13);
+
 </script>
 <script>fetch('https://abacus.jasoncameron.dev/hit/deportivas-futuro-9m3k7x/visitas').catch(function(){});</script>
 </body>
