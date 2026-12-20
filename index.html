@@ -34,14 +34,20 @@
      (texto en x 190–2548, y 225–791 de 2736×912), sin tocar el diseño.
      Así «del futuro» queda abajo de «Deportivas», pegado al margen
      derecho de ese bloque, justo bajo el final de la s. */
-  h1{margin:0;line-height:0}
-  .banner{
-    display:block;width:112px;margin:0;padding:0;
-    aspect-ratio:2358/566;overflow:hidden;
+  h1{margin:0;line-height:1.2}
+  /* Logotipo de la marca Reactor, bien visible arriba en la cabecera,
+     sobre su fondo negro, con «Deportivas del futuro» debajo en
+     pequeño. Solo cabecera: no va en las fichas de los modelos. */
+  .brand{
+    display:block;width:min(520px,100%);margin:0;
+    background:#000;border-radius:14px;
+    padding:14px 18px 11px;
   }
-  .banner img{
-    display:block;width:116.03%;max-width:none;height:auto;
-    margin:-9.54% 0 0 -8.06%;
+  .brand img{display:block;width:100%;height:auto}
+  .brand small{
+    display:block;margin-top:7px;color:#fff;
+    font-size:15px;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;text-align:center;
   }
   .menu{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap}
   .menu a{
@@ -140,7 +146,7 @@
 <body>
 <main>
   <header class="topbar">
-    <h1><span class="banner"><img src="img/foto-01-d583d4133a.svg" alt="Deportivas del futuro" width="2736" height="912"></span></h1>
+    <h1><span class="brand"><img src="img/logo-reactor-bdaeaaa98e.svg" alt="Reactor" width="1200" height="294"><small>Deportivas del futuro</small></span></h1>
     <nav class="menu" aria-label="Modelos">
       <a href="#modelo-20"><span class="dot" style="background:linear-gradient(135deg,#e8e2d4 55%,#c9a227 55%)" aria-hidden="true"></span>AURUM-20</a>
       <a href="#modelo-21"><span class="dot" style="background:linear-gradient(135deg,#141414 55%,#1479ff 55%)" aria-hidden="true"></span>NOCTURNE-21</a>
