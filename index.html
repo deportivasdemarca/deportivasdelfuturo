@@ -59,16 +59,12 @@
   .dot1{background:linear-gradient(135deg,#5b21e8 55%,#1479ff 55%)}
   .dot2{background:linear-gradient(135deg,#ff5a4e 55%,#1479ff 55%)}
   .dot3{background:linear-gradient(135deg,#141414 55%,#f26d0d 55%)}
-  /* Rejilla de modelos: para añadir uno nuevo, copia un bloque
-     <article class="modelo">…</article> y cambia foto, nombre y línea.
-     En la portada las tres zapatillas quedan simétricas: mismo ancho
-     (en torno al 87% del lienzo) y la suela apoyada en la misma recta
-     (al 84% de la altura). Cada foto original trae la zapatilla a un
-     tamaño y una altura distintos, así que la del medio se agranda y
-     se sube un poco, y la última se reduce y se baja hasta esa línea.
-     El fondo gris de las fotos es el mismo del lienzo (#e7e7e9), por
-     lo que el ajuste no deja costuras. Solo afecta a la portada; las
-     fichas de abajo conservan sus fotos tal cual. */
+  /* Rejilla de modelos: todas las zapatillas en la misma línea recta.
+     Cada foto se ajusta con la tabla ALIGN del script (solo encuadre,
+     escala y posición sobre el fondo gris #e7e7e9, sin tocar el
+     diseño): mismo ancho (87% del lienzo), punta a la izquierda y la
+     suela apoyada exactamente al 84% de la altura en los 19 modelos,
+     en portada y en las vistas de cada ficha. */
   .rejilla{
     margin-top:clamp(20px,3vw,32px);
     display:grid;gap:clamp(28px,4vw,44px) 16px;
@@ -80,8 +76,6 @@
   .lienzo{aspect-ratio:1/1;background:#e7e7e9;overflow:hidden}
   .lienzo img{display:block;width:100%;height:100%;object-fit:cover}
   /* ARMED-01 ya viene al tamaño y en la línea de referencia. */
-  .lienzo img.foto-02{transform:translateY(-8.5%) scale(1.25)}
-  .lienzo img.foto-03{transform:translateY(13.4%) scale(.945)}
   .modelo h2{
     margin-top:13px;
     font-size:clamp(.88rem,1.35vw,1.02rem);font-weight:600;line-height:1.1;letter-spacing:.01em;
@@ -179,7 +173,7 @@
     <article class="modelo">
       <a href="#modelo-16" aria-label="Ver la ficha completa del VOLTIQ-16">
         <div class="lienzo">
-          <img src="img/foto-123-6e742fa8bb.svg" alt="VOLTIQ-16 bota alta gris con reactor azul y luces en la suela, vista lateral recta">
+          <img style="transform:translate(-0.06%,3.58%) scale(1.1267)" src="img/foto-123-6e742fa8bb.svg" alt="VOLTIQ-16 bota alta gris con reactor azul y luces en la suela, vista lateral recta">
         </div>
         <h2>VOLTIQ-16</h2>
         <p>Lifestyle / Futurista — bota alta gris estrambótica, con reactor luminoso y luces azules.</p>
@@ -188,7 +182,7 @@
     <article class="modelo">
       <a href="#modelo-13" aria-label="Ver la ficha completa del REACTOR-13">
         <div class="lienzo">
-          <img src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo con reactor azul y muelles traseros, vista lateral">
+          <img style="transform:translate(-0.00%,7.14%) scale(1.0116)" src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo con reactor azul y muelles traseros, vista lateral">
         </div>
         <h2>REACTOR-13</h2>
         <p>Lifestyle / Futurista — naranja y amarillo, con reactor luminoso y muelles traseros.</p>
@@ -197,7 +191,7 @@
     <article class="modelo">
       <a href="#modelo-19" aria-label="Ver la ficha completa del LEÓN-19">
         <div class="lienzo">
-          <img src="img/foto-135-5f286ad0e3.svg" alt="LEÓN-19 botín negro y amarillo neón con suela altísima, muelles, circuitos visibles y reactor luminoso, vista lateral">
+          <img style="transform:translate(-0.06%,-0.44%) scale(1.0129)" src="img/foto-135-5f286ad0e3.svg" alt="LEÓN-19 botín negro y amarillo neón con suela altísima, muelles, circuitos visibles y reactor luminoso, vista lateral">
         </div>
         <h2>LEÓN-19</h2>
         <p>Lifestyle / Futurista — botín negro y amarillo neón, suela altísima con muelles, circuitos y reactor luminoso.</p>
@@ -206,7 +200,7 @@
     <article class="modelo">
       <a href="#modelo-17" aria-label="Ver la ficha completa del CIRCUIT-17">
         <div class="lienzo">
-          <img src="img/foto-125-1cd548f247.svg" alt="CIRCUIT-17 blanca con suela cuchilla rosa, morado y azul, circuitos visibles y reactor luminoso, vista lateral">
+          <img style="transform:translate(-0.45%,-0.31%) scale(1.0090)" src="img/foto-125-1cd548f247.svg" alt="CIRCUIT-17 blanca con suela cuchilla rosa, morado y azul, circuitos visibles y reactor luminoso, vista lateral">
         </div>
         <h2>CIRCUIT-17</h2>
         <p>Running / Futurista — blanca con suela cuchilla rosa, morado y azul, circuitos por dentro y reactor luminoso.</p>
@@ -215,7 +209,7 @@
     <article class="modelo">
       <a href="#modelo-18" aria-label="Ver la ficha completa del BLADE-18">
         <div class="lienzo">
-          <img src="img/foto-130-652e9fb060.svg" alt="BLADE-18 blanca y azul neón con suela de puntas, circuitos visibles y reactor luminoso, vista lateral">
+          <img style="transform:translate(0.44%,0.30%) scale(0.9911)" src="img/foto-130-652e9fb060.svg" alt="BLADE-18 blanca y azul neón con suela de puntas, circuitos visibles y reactor luminoso, vista lateral">
         </div>
         <h2>BLADE-18</h2>
         <p>Running / Futurista — blanca y azul neón, suela de puntas, circuitos por dentro y reactor luminoso.</p>
@@ -224,7 +218,7 @@
     <article class="modelo">
       <a href="#modelo-14" aria-label="Ver la ficha completa del REACTOR-14">
         <div class="lienzo">
-          <img src="img/foto-107-b380a759a6.svg" alt="REACTOR-14 en negro y azul con reactor luminoso y muelles traseros, vista lateral">
+          <img style="transform:translate(0.34%,7.25%) scale(1.0116)" src="img/foto-107-b380a759a6.svg" alt="REACTOR-14 en negro y azul con reactor luminoso y muelles traseros, vista lateral">
         </div>
         <h2>REACTOR-14</h2>
         <p>Lifestyle / Futurista — negra y azul, con reactor luminoso y muelles traseros.</p>
@@ -233,7 +227,7 @@
     <article class="modelo">
       <a href="#modelo-15" aria-label="Ver la ficha completa del TITAN-15">
         <div class="lienzo">
-          <img src="img/foto-112-79ba7df6e4.svg" alt="TITAN-15 militar verde oliva y arena con reactor luminoso y muelles traseros, vista lateral">
+          <img style="transform:translate(0.18%,6.79%) scale(1.0510)" src="img/foto-112-79ba7df6e4.svg" alt="TITAN-15 militar verde oliva y arena con reactor luminoso y muelles traseros, vista lateral">
         </div>
         <h2>TITAN-15</h2>
         <p>Baloncesto / Lifestyle — bota militar verde oliva y arena, con reactor luminoso y muelles traseros.</p>
@@ -242,7 +236,7 @@
     <article class="modelo">
       <a href="#modelo-10" aria-label="Ver la ficha completa del LAVA-10">
         <div class="lienzo">
-          <img src="img/foto-99-4e441d5261.svg" alt="LAVA-10 en rojo lava, vista lateral">
+          <img style="transform:translate(-0.00%,7.29%) scale(1.0558)" src="img/foto-99-4e441d5261.svg" alt="LAVA-10 en rojo lava, vista lateral">
         </div>
         <h2>LAVA-10</h2>
         <p>Lifestyle / Futurista — rojo lava, amarillo y cobalto, con luces integradas.</p>
@@ -251,7 +245,7 @@
     <article class="modelo">
       <a href="#modelo-11" aria-label="Ver la ficha completa del COBRE-11">
         <div class="lienzo">
-          <img src="img/foto-100-7f6facb40e.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
+          <img style="transform:translate(-0.00%,6.92%) scale(1.0553)" src="img/foto-100-7f6facb40e.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
         </div>
         <h2>COBRE-11</h2>
         <p>Lifestyle / Futurista — cobre y ámbar, con circuitos turquesa luminosos y detalles dorados.</p>
@@ -260,7 +254,7 @@
     <article class="modelo">
       <a href="#modelo-12" aria-label="Ver la ficha completa del ESMERALDA-12">
         <div class="lienzo">
-          <img src="img/foto-101-78f7369c8f.svg" alt="ESMERALDA-12 en blanco hielo y verde esmeralda, vista lateral">
+          <img style="transform:translate(0.06%,7.30%) scale(1.0538)" src="img/foto-101-78f7369c8f.svg" alt="ESMERALDA-12 en blanco hielo y verde esmeralda, vista lateral">
         </div>
         <h2>ESMERALDA-12</h2>
         <p>Lifestyle / Futurista — blanco hielo y plata, con verde esmeralda, dorado champán y hélice lateral.</p>
@@ -269,7 +263,7 @@
     <article class="modelo">
       <a href="#modelo-01" aria-label="Ver la ficha completa del ARMED-01">
         <div class="lienzo">
-          <img src="img/foto-02-f62a2cf39f.svg" alt="ARMED-01: zapatilla alta blanca con morado y azul luminoso, con aletas en el talón, vista de lado sobre fondo gris claro">
+          <img style="transform:translate(0.06%,0.17%) scale(0.9949)" src="img/foto-02-f62a2cf39f.svg" alt="ARMED-01: zapatilla alta blanca con morado y azul luminoso, con aletas en el talón, vista de lado sobre fondo gris claro">
         </div>
         <h2>ARMED-01</h2>
         <p>Baloncesto / Lifestyle — alta, con aletas y luz en la mediasuela.</p>
@@ -278,7 +272,7 @@
     <article class="modelo">
       <a href="#modelo-02" aria-label="Ver la ficha completa del DREMS-02">
         <div class="lienzo">
-          <img class="foto-02" src="img/foto-03-44123a7147.svg" alt="DREMS-02: runner baja blanca con morado y azul y suela gruesa degradada, vista de lado sobre fondo gris claro">
+          <img style="transform:translate(-0.00%,-9.50%) scale(1.2468)" class="foto-02" src="img/foto-03-44123a7147.svg" alt="DREMS-02: runner baja blanca con morado y azul y suela gruesa degradada, vista de lado sobre fondo gris claro">
         </div>
         <h2>DREMS-02</h2>
         <p>Running / Lifestyle — suela gruesa con luces y picos futuristas.</p>
@@ -287,7 +281,7 @@
     <article class="modelo">
       <a href="#modelo-03" aria-label="Ver la ficha completa del DREMA-03">
         <div class="lienzo">
-          <img class="foto-03" src="img/foto-04-50eeff3746.svg" alt="DREMA-03: zapatilla alta negra y plata con naranja, azul y morado y muelles naranjas en el talón, vista de lado sobre fondo gris">
+          <img style="transform:translate(0.05%,13.43%) scale(0.9445)" class="foto-03" src="img/foto-04-50eeff3746.svg" alt="DREMA-03: zapatilla alta negra y plata con naranja, azul y morado y muelles naranjas en el talón, vista de lado sobre fondo gris">
         </div>
         <h2>DREMA-03</h2>
         <p>Lifestyle — alta, negra y plata con muelles naranjas en el talón.</p>
@@ -296,7 +290,7 @@
     <article class="modelo">
       <a href="#modelo-04" aria-label="Ver la ficha completa del ORBIT-04">
         <div class="lienzo">
-          <img src="img/foto-05-d19c465ad2.svg" alt="ORBIT-04 en azul eléctrico, vista lateral">
+          <img style="transform:translate(-0.00%,7.27%) scale(1.0553)" src="img/foto-05-d19c465ad2.svg" alt="ORBIT-04 en azul eléctrico, vista lateral">
         </div>
         <h2>ORBIT-04</h2>
         <p>Lifestyle / Futurista — azul eléctrico y cian, con paneles facetados y suela agresiva.</p>
@@ -305,7 +299,7 @@
     <article class="modelo">
       <a href="#modelo-05" aria-label="Ver la ficha completa del NOVA-05">
         <div class="lienzo">
-          <img src="img/foto-06-bc8295af67.svg" alt="NOVA-05 en magenta, vista lateral">
+          <img style="transform:translate(0.06%,7.30%) scale(1.0538)" src="img/foto-06-bc8295af67.svg" alt="NOVA-05 en magenta, vista lateral">
         </div>
         <h2>NOVA-05</h2>
         <p>Lifestyle / Futurista — magenta y morado, con líneas curvas y brillo neón.</p>
@@ -314,7 +308,7 @@
     <article class="modelo">
       <a href="#modelo-06" aria-label="Ver la ficha completa del VECTOR-06">
         <div class="lienzo">
-          <img src="img/foto-07-925d083a07.svg" alt="VECTOR-06 en lima, vista lateral">
+          <img style="transform:translate(0.12%,7.12%) scale(1.0610)" src="img/foto-07-925d083a07.svg" alt="VECTOR-06 en lima, vista lateral">
         </div>
         <h2>VECTOR-06</h2>
         <p>Running / Futurista — lima y amarillo, ligera y afilada como una flecha.</p>
@@ -323,7 +317,7 @@
     <article class="modelo">
       <a href="#modelo-07" aria-label="Ver la ficha completa del TITAN-07">
         <div class="lienzo">
-          <img src="img/foto-08-7487c7f1b0.svg" alt="TITAN-07 en negro y rojo, vista lateral">
+          <img style="transform:translate(0.06%,7.30%) scale(1.0538)" src="img/foto-08-7487c7f1b0.svg" alt="TITAN-07 en negro y rojo, vista lateral">
         </div>
         <h2>TITAN-07</h2>
         <p>Baloncesto / Lifestyle — bota alta negra con las tiras rojas y estructura metálica.</p>
@@ -332,7 +326,7 @@
     <article class="modelo">
       <a href="#modelo-08" aria-label="Ver la ficha completa del COMET-08">
         <div class="lienzo">
-          <img src="img/foto-09-72fa7ed090.svg" alt="COMET-08 en violeta y lima, vista lateral">
+          <img style="transform:translate(0.17%,7.45%) scale(1.0482)" src="img/foto-09-72fa7ed090.svg" alt="COMET-08 en violeta y lima, vista lateral">
         </div>
         <h2>COMET-08</h2>
         <p>Lifestyle / Futurista — violeta y lima, con suela escultórica de alto impacto.</p>
@@ -341,7 +335,7 @@
     <article class="modelo">
       <a href="#modelo-09" aria-label="Ver la ficha completa del PUENTE-09">
         <div class="lienzo">
-          <img src="img/foto-10-1aa1ae4617.svg" alt="PUENTE-09 en turquesa, vista lateral">
+          <img style="transform:translate(-0.06%,7.30%) scale(1.0538)" src="img/foto-10-1aa1ae4617.svg" alt="PUENTE-09 en turquesa, vista lateral">
         </div>
         <h2>PUENTE-09</h2>
         <p>Running / Futurista — turquesa y magenta, con el puente abierto en el medio de la suela.</p>
@@ -354,7 +348,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del VOLTIQ-16. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-123-6e742fa8bb.svg" alt="VOLTIQ-16 bota alta gris, vista lateral recta">
+        <img style="transform:translate(-0.06%,3.58%) scale(1.1267)" class="main-img" src="img/foto-123-6e742fa8bb.svg" alt="VOLTIQ-16 bota alta gris, vista lateral recta">
         <span class="counter">1 / 6</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del VOLTIQ-16">←</span>
@@ -380,7 +374,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del REACTOR-13. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo, vista lateral">
+        <img style="transform:translate(-0.00%,7.14%) scale(1.0116)" class="main-img" src="img/foto-102-58475d38e7.svg" alt="REACTOR-13 en naranja y amarillo, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del REACTOR-13">←</span>
@@ -406,7 +400,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del LEÓN-19. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-135-5f286ad0e3.svg" alt="LEÓN-19 botín negro y amarillo neón con suela altísima, muelles, circuitos visibles y reactor luminoso, vista lateral">
+        <img style="transform:translate(-0.06%,-0.44%) scale(1.0129)" class="main-img" src="img/foto-135-5f286ad0e3.svg" alt="LEÓN-19 botín negro y amarillo neón con suela altísima, muelles, circuitos visibles y reactor luminoso, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del LEÓN-19">←</span>
@@ -432,7 +426,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del CIRCUIT-17. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-125-1cd548f247.svg" alt="CIRCUIT-17 blanca con suela cuchilla rosa, morado y azul, circuitos visibles y reactor luminoso, vista lateral">
+        <img style="transform:translate(-0.45%,-0.31%) scale(1.0090)" class="main-img" src="img/foto-125-1cd548f247.svg" alt="CIRCUIT-17 blanca con suela cuchilla rosa, morado y azul, circuitos visibles y reactor luminoso, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del CIRCUIT-17">←</span>
@@ -458,7 +452,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del BLADE-18. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-130-652e9fb060.svg" alt="BLADE-18 blanca y azul neón con suela de puntas, circuitos visibles y reactor luminoso, vista lateral">
+        <img style="transform:translate(0.44%,0.30%) scale(0.9911)" class="main-img" src="img/foto-130-652e9fb060.svg" alt="BLADE-18 blanca y azul neón con suela de puntas, circuitos visibles y reactor luminoso, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del BLADE-18">←</span>
@@ -484,7 +478,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del REACTOR-14. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-107-b380a759a6.svg" alt="REACTOR-14 en negro y azul, vista lateral">
+        <img style="transform:translate(0.34%,7.25%) scale(1.0116)" class="main-img" src="img/foto-107-b380a759a6.svg" alt="REACTOR-14 en negro y azul, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del REACTOR-14">←</span>
@@ -510,7 +504,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del TITAN-15. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-112-79ba7df6e4.svg" alt="TITAN-15 militar verde oliva y arena, vista lateral">
+        <img style="transform:translate(0.18%,6.79%) scale(1.0510)" class="main-img" src="img/foto-112-79ba7df6e4.svg" alt="TITAN-15 militar verde oliva y arena, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del TITAN-15">←</span>
@@ -536,7 +530,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del ARMED-01. Toca para ver la siguiente vista de este color">
-        <img class="main-img" src="img/foto-02-f62a2cf39f.svg" alt="ARMED-01 en morado, vista lateral">
+        <img style="transform:translate(0.06%,0.17%) scale(0.9949)" class="main-img" src="img/foto-02-f62a2cf39f.svg" alt="ARMED-01 en morado, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del ARMED-01">←</span>
@@ -563,7 +557,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del DREMS-02. Toca para ver la siguiente vista de este color">
-        <img class="main-img" src="img/foto-03-44123a7147.svg" alt="DREMS-02 en blanco, vista lateral">
+        <img style="transform:translate(-0.00%,-9.50%) scale(1.2468)" class="main-img" src="img/foto-03-44123a7147.svg" alt="DREMS-02 en blanco, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del DREMS-02">←</span>
@@ -590,7 +584,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del DREMA-03. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-04-50eeff3746.svg" alt="DREMA-03 en negro y plata, vista lateral">
+        <img style="transform:translate(0.05%,13.43%) scale(0.9445)" class="main-img" src="img/foto-04-50eeff3746.svg" alt="DREMA-03 en negro y plata, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del DREMA-03">←</span>
@@ -617,7 +611,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del ORBIT-04. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-05-d19c465ad2.svg" alt="ORBIT-04 en azul eléctrico, vista lateral">
+        <img style="transform:translate(-0.00%,7.27%) scale(1.0553)" class="main-img" src="img/foto-05-d19c465ad2.svg" alt="ORBIT-04 en azul eléctrico, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del ORBIT-04">←</span>
@@ -643,7 +637,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del NOVA-05. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-06-bc8295af67.svg" alt="NOVA-05 en magenta, vista lateral">
+        <img style="transform:translate(0.06%,7.30%) scale(1.0538)" class="main-img" src="img/foto-06-bc8295af67.svg" alt="NOVA-05 en magenta, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del NOVA-05">←</span>
@@ -669,7 +663,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del VECTOR-06. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-07-925d083a07.svg" alt="VECTOR-06 en lima, vista lateral">
+        <img style="transform:translate(0.12%,7.12%) scale(1.0610)" class="main-img" src="img/foto-07-925d083a07.svg" alt="VECTOR-06 en lima, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del VECTOR-06">←</span>
@@ -695,7 +689,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del TITAN-07. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-08-7487c7f1b0.svg" alt="TITAN-07 en negro y rojo, vista lateral">
+        <img style="transform:translate(0.06%,7.30%) scale(1.0538)" class="main-img" src="img/foto-08-7487c7f1b0.svg" alt="TITAN-07 en negro y rojo, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del TITAN-07">←</span>
@@ -721,7 +715,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del COMET-08. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-09-72fa7ed090.svg" alt="COMET-08 en violeta y lima, vista lateral">
+        <img style="transform:translate(0.17%,7.45%) scale(1.0482)" class="main-img" src="img/foto-09-72fa7ed090.svg" alt="COMET-08 en violeta y lima, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del COMET-08">←</span>
@@ -747,7 +741,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del PUENTE-09. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-10-1aa1ae4617.svg" alt="PUENTE-09 en turquesa, vista lateral">
+        <img style="transform:translate(-0.06%,7.30%) scale(1.0538)" class="main-img" src="img/foto-10-1aa1ae4617.svg" alt="PUENTE-09 en turquesa, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del PUENTE-09">←</span>
@@ -773,7 +767,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del LAVA-10. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-99-4e441d5261.svg" alt="LAVA-10 en rojo lava, vista lateral">
+        <img style="transform:translate(-0.00%,7.29%) scale(1.0558)" class="main-img" src="img/foto-99-4e441d5261.svg" alt="LAVA-10 en rojo lava, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del LAVA-10">←</span>
@@ -799,7 +793,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del COBRE-11. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-100-7f6facb40e.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
+        <img style="transform:translate(-0.00%,6.92%) scale(1.0553)" class="main-img" src="img/foto-100-7f6facb40e.svg" alt="COBRE-11 en cobre y ámbar, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del COBRE-11">←</span>
@@ -825,7 +819,7 @@
     <nav class="thumbs" aria-label="Vistas de este color"></nav>
     <div>
       <button class="stage" type="button" aria-label="Foto principal del ESMERALDA-12. Toca para ver la siguiente vista">
-        <img class="main-img" src="img/foto-101-78f7369c8f.svg" alt="ESMERALDA-12 en blanco hielo y esmeralda, vista lateral">
+        <img style="transform:translate(0.06%,7.30%) scale(1.0538)" class="main-img" src="img/foto-101-78f7369c8f.svg" alt="ESMERALDA-12 en blanco hielo y esmeralda, vista lateral">
         <span class="counter">1 / 5</span>
         <span class="arrows">
           <span class="arrow prev" role="button" tabindex="0" aria-label="Vista anterior del ESMERALDA-12">←</span>
@@ -850,6 +844,9 @@
 </main>
 <script>
 function view(src,label){return{src:src,label:label};}
+var ALIGN={"img/foto-04-50eeff3746.svg":"translate(0.05%,13.43%) scale(0.9445)","img/foto-57-fc1550e01c.svg":"translate(0.22%,10.19%) scale(0.9922)","img/foto-58-32ae0a25aa.svg":"translate(-0.19%,-2.69%) scale(1.0000)","img/foto-59-6a72bc5a3b.svg":"translate(-0.06%,-0.25%) scale(1.0000)","img/foto-05-d19c465ad2.svg":"translate(-0.00%,7.27%) scale(1.0553)","img/foto-06-bc8295af67.svg":"translate(0.06%,7.30%) scale(1.0538)","img/foto-07-925d083a07.svg":"translate(0.12%,7.12%) scale(1.0610)","img/foto-08-7487c7f1b0.svg":"translate(0.06%,7.30%) scale(1.0538)","img/foto-09-72fa7ed090.svg":"translate(0.17%,7.45%) scale(1.0482)","img/foto-10-1aa1ae4617.svg":"translate(-0.06%,7.30%) scale(1.0538)","img/foto-99-4e441d5261.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-100-7f6facb40e.svg":"translate(-0.00%,6.92%) scale(1.0553)","img/foto-101-78f7369c8f.svg":"translate(0.06%,7.30%) scale(1.0538)","img/foto-102-58475d38e7.svg":"translate(-0.00%,7.14%) scale(1.0116)","img/foto-103-08b3b3218e.svg":"translate(-0.11%,7.07%) scale(1.0142)","img/foto-104-f39f7da106.svg":"translate(-0.00%,5.75%) scale(1.0550)","img/foto-105-1decdd7bbd.svg":"translate(-0.06%,5.16%) scale(1.0550)","img/foto-107-b380a759a6.svg":"translate(0.34%,7.25%) scale(1.0116)","img/foto-108-0871bb29b4.svg":"translate(-0.34%,7.29%) scale(1.0142)","img/foto-109-f1a86b3f39.svg":"translate(-0.47%,5.63%) scale(1.0550)","img/foto-110-99e3ad4e78.svg":"translate(-0.00%,5.87%) scale(1.0550)","img/foto-112-79ba7df6e4.svg":"translate(0.18%,6.79%) scale(1.0510)","img/foto-113-d8ba74c4ea.svg":"translate(-0.40%,-5.13%) scale(1.0209)","img/foto-114-037628931b.svg":"translate(-0.11%,-2.80%) scale(0.9600)","img/foto-115-7661aaef49.svg":"translate(-0.16%,-3.97%) scale(0.9600)","img/foto-123-6e742fa8bb.svg":"translate(-0.06%,3.58%) scale(1.1267)","img/foto-117-cd3d8e9535.svg":"translate(0.38%,4.13%) scale(1.1391)","img/foto-118-12b64071a6.svg":"translate(-1.15%,-5.95%) scale(0.9851)","img/foto-119-7268c3273a.svg":"translate(-0.37%,-5.15%) scale(0.9600)","img/foto-120-a203fb5e61.svg":"translate(-1.55%,-6.53%) scale(0.9600)","img/foto-125-1cd548f247.svg":"translate(-0.45%,-0.31%) scale(1.0090)","img/foto-124-397747f624.svg":"translate(-0.11%,-0.22%) scale(1.0064)","img/foto-126-31f0f3646d.svg":"translate(-0.11%,-5.57%) scale(0.9600)","img/foto-127-39cbea1797.svg":"translate(-0.05%,-5.68%) scale(0.9600)","img/foto-130-652e9fb060.svg":"translate(0.44%,0.30%) scale(0.9911)","img/foto-129-49818bae0f.svg":"translate(-0.22%,0.30%) scale(0.9911)","img/foto-131-23151807be.svg":"translate(0.05%,-3.66%) scale(0.9287)","img/foto-132-df32fbb142.svg":"translate(-0.00%,-5.36%) scale(0.9600)","img/foto-135-5f286ad0e3.svg":"translate(-0.06%,-0.44%) scale(1.0129)","img/foto-134-c68b9759a8.svg":"translate(0.06%,-0.26%) scale(1.0077)","img/foto-136-0ccca30b12.svg":"translate(-0.11%,-5.89%) scale(0.9600)","img/foto-137-3c716cb65e.svg":"translate(-0.06%,-3.11%) scale(1.0000)","img/foto-13-dc3058e544.svg":"translate(-0.07%,-0.08%) scale(1.0000)","img/foto-14-e2ee1a74d7.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-15-9311808a42.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-16-33029619d4.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-18-ff6f2c471b.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-19-7e4bb4522d.svg":"translate(-0.00%,0.19%) scale(0.9943)","img/foto-20-0b96e01633.svg":"translate(-0.00%,0.19%) scale(0.9943)","img/foto-21-a559139003.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-23-420b67c9be.svg":"translate(0.06%,0.00%) scale(1.0000)","img/foto-24-fc56fe8757.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-25-4f8c113bcc.svg":"translate(-0.03%,0.17%) scale(0.9950)","img/foto-26-84a19ab25d.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-28-8b641fc3d9.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-29-2a940608c7.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-30-8b710efa36.svg":"translate(-0.00%,0.19%) scale(0.9943)","img/foto-31-31d34a938f.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-33-0c47b812d6.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-34-9ba85057dd.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-35-c87af3e39b.svg":"translate(-0.00%,0.19%) scale(0.9943)","img/foto-36-c7faf50a49.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-38-fd60667ac5.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-39-66946dfef7.svg":"translate(-0.03%,0.17%) scale(0.9950)","img/foto-40-8c091247f3.svg":"translate(0.03%,0.17%) scale(0.9950)","img/foto-41-6628d4ae66.svg":"translate(-0.03%,0.00%) scale(1.0000)","img/foto-43-550aefffe4.svg":"translate(-0.00%,-3.06%) scale(1.0000)","img/foto-44-d05fcac0dc.svg":"translate(0.04%,-8.45%) scale(1.2484)","img/foto-45-2aa27a2097.svg":"translate(-0.00%,-8.33%) scale(1.2451)","img/foto-46-2df9271f6f.svg":"translate(-0.03%,0.00%) scale(1.0000)","img/foto-48-80056ee9a5.svg":"translate(0.03%,-3.50%) scale(1.0000)","img/foto-49-fd0b20c8a4.svg":"translate(0.04%,-8.45%) scale(1.2484)","img/foto-50-0ad2b9a6c9.svg":"translate(-0.00%,-8.41%) scale(1.2473)","img/foto-51-6d41cf756c.svg":"translate(0.03%,0.06%) scale(1.0000)","img/foto-53-d99c3203f0.svg":"translate(0.06%,-2.81%) scale(1.0000)","img/foto-54-34c1d9b255.svg":"translate(-0.00%,-8.48%) scale(1.2496)","img/foto-55-52a9e7e861.svg":"translate(0.04%,-8.37%) scale(1.2462)","img/foto-56-24da53cafe.svg":"translate(-0.00%,0.00%) scale(1.0000)","img/foto-02-f62a2cf39f.svg":"translate(0.06%,0.17%) scale(0.9949)","img/foto-03-44123a7147.svg":"translate(-0.00%,-9.50%) scale(1.2468)","img/foto-61-d4425a3b20.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-62-00e5f74a49.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-63-d6be85b04d.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-65-dfe4cec861.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-66-cd1aece59b.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-67-300ed6c846.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-69-fa5e3d9eeb.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-70-9340baf027.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-71-1a9b8aeca3.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-73-1a1ad8cb2d.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-74-3ab0475dae.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-75-71fddbd38b.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-77-0bbceffa7c.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-78-5706ab82cc.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-79-18dd095965.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-81-4227ac297b.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-82-6c5aa8e25e.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-83-3ea7eab5ab.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-85-d430219ab9.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-86-79987e78ee.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-87-944f3159a7.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-90-3d7b3c83f9.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-91-4cc46caa19.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-92-b734e362fa.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-95-a108646742.svg":"translate(-0.00%,7.29%) scale(1.0558)","img/foto-96-06e82fed20.svg":"translate(-0.00%,7.31%) scale(1.0550)","img/foto-97-5c2c9003e8.svg":"translate(-0.00%,7.31%) scale(1.0550)"};
+function applyAlign(el,src){el.style.transform=ALIGN[src]||"";}
+
 var IMGS={"modelo01-amarillo-boceto":"img/foto-12-15b0697696.svg","modelo01-amarillo-frontal":"img/foto-13-dc3058e544.svg","modelo01-amarillo-lateral-contrario":"img/foto-14-e2ee1a74d7.svg","modelo01-amarillo-lateral":"img/foto-15-9311808a42.svg","modelo01-amarillo-trasera":"img/foto-16-33029619d4.svg","modelo01-azul-boceto":"img/foto-17-e25dc9fb2d.svg","modelo01-azul-frontal":"img/foto-18-ff6f2c471b.svg","modelo01-azul-lateral-contrario":"img/foto-19-7e4bb4522d.svg","modelo01-azul-lateral":"img/foto-20-0b96e01633.svg","modelo01-azul-trasera":"img/foto-21-a559139003.svg","modelo01-morado-boceto":"img/foto-22-c33dd57bea.svg","modelo01-morado-frontal":"img/foto-23-420b67c9be.svg","modelo01-morado-lateral-contrario":"img/foto-24-fc56fe8757.svg","modelo01-morado-lateral":"img/foto-25-4f8c113bcc.svg","modelo01-morado-trasera":"img/foto-26-84a19ab25d.svg","modelo01-naranja-boceto":"img/foto-27-660fbc2df5.svg","modelo01-naranja-frontal":"img/foto-28-8b641fc3d9.svg","modelo01-naranja-lateral-contrario":"img/foto-29-2a940608c7.svg","modelo01-naranja-lateral":"img/foto-30-8b710efa36.svg","modelo01-naranja-trasera":"img/foto-31-31d34a938f.svg","modelo01-rojo-boceto":"img/foto-32-ba3e209d45.svg","modelo01-rojo-frontal":"img/foto-33-0c47b812d6.svg","modelo01-rojo-lateral-contrario":"img/foto-34-9ba85057dd.svg","modelo01-rojo-lateral":"img/foto-35-c87af3e39b.svg","modelo01-rojo-trasera":"img/foto-36-c7faf50a49.svg","modelo01-rosa-boceto":"img/foto-37-65c8cd80cf.svg","modelo01-rosa-frontal":"img/foto-38-fd60667ac5.svg","modelo01-rosa-lateral-contrario":"img/foto-39-66946dfef7.svg","modelo01-rosa-lateral":"img/foto-40-8c091247f3.svg","modelo01-rosa-trasera":"img/foto-41-6628d4ae66.svg","modelo02-blanco-boceto":"img/foto-42-0c1f800bd2.svg","modelo02-blanco-frontal":"img/foto-43-550aefffe4.svg","modelo02-blanco-lateral-contrario":"img/foto-44-d05fcac0dc.svg","modelo02-blanco-lateral":"img/foto-45-2aa27a2097.svg","modelo02-blanco-trasera":"img/foto-46-2df9271f6f.svg","modelo02-coral-boceto":"img/foto-47-910dced3b5.svg","modelo02-coral-frontal":"img/foto-48-80056ee9a5.svg","modelo02-coral-lateral-contrario":"img/foto-49-fd0b20c8a4.svg","modelo02-coral-lateral":"img/foto-50-0ad2b9a6c9.svg","modelo02-coral-trasera":"img/foto-51-6d41cf756c.svg","modelo02-negro-boceto":"img/foto-52-64be154dc7.svg","modelo02-negro-frontal":"img/foto-53-d99c3203f0.svg","modelo02-negro-lateral-contrario":"img/foto-54-34c1d9b255.svg","modelo02-negro-lateral":"img/foto-55-52a9e7e861.svg","modelo02-negro-trasera":"img/foto-56-24da53cafe.svg"};
 function colorViews(model,color){
   var base=model+'-'+color+'-';
@@ -898,7 +895,7 @@ function initModel(rootId,modelName,colors){
       var b=document.createElement('button');b.type='button';
       b.className='thumb'+(n===i?' active':'');
       b.setAttribute('aria-label','Ver '+modelName+' en '+colors[c].name.toLowerCase()+': '+v.label.toLowerCase());
-      var t=document.createElement('img');t.src=v.src;t.alt='';b.appendChild(t);
+      var t=document.createElement('img');t.src=v.src;t.alt='';applyAlign(t,v.src);b.appendChild(t);
       b.addEventListener('click',function(){show(n);});
       thumbs.appendChild(b);
     });
@@ -906,7 +903,7 @@ function initModel(rootId,modelName,colors){
   function show(n){
     var views=colors[c].views;
     i=(n+views.length)%views.length;
-    img.src=views[i].src;
+    img.src=views[i].src;applyAlign(img,views[i].src);
     img.alt=modelName+' en '+colors[c].name.toLowerCase()+', '+views[i].label.toLowerCase();
     counter.textContent=(i+1)+' / '+views.length;
     caption.textContent=colors[c].name+' — '+views[i].label.toLowerCase();
