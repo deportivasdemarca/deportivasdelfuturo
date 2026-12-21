@@ -494,6 +494,10 @@
         </span>
       </button>
       <p class="caption">Negro desgastado y amarillo — vista lateral</p>
+      <button class="video-btn" type="button" id="garra24-video-btn" aria-expanded="false" aria-controls="garra24-video">▶ Vídeo</button>
+      <video class="modelo-video" id="garra24-video" controls playsinline preload="none" poster="img/foto-154-d65e86ab81.svg" hidden>
+        <source src="video/garra-24-video.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="info">
       <h2 class="title">GARRA-24</h2>
@@ -1346,6 +1350,7 @@ initModel('modelo-24','GARRA-24',modelo24);
 var modelo25=[{name:'Verde y morado',dot:'linear-gradient(135deg,#4a7c2f 55%,#6b21a8 55%)',views:[view('img/foto-159-2c2629a9e8.svg','Vista lateral'),view('img/foto-160-2e64eacb1b.svg','El otro lado'),view('img/foto-161-42a2c55927.svg','Vista trasera'),view('img/foto-162-b1afd5d025.svg','Vista frontal'),view('img/foto-163-9860c769d4.svg','Boceto del concepto')]}];
 initModel('modelo-25','GAMMA-25',modelo25);
 (function(){var btn=document.getElementById('titan15-video-btn'),vid=document.getElementById('titan15-video');if(!btn||!vid)return;btn.addEventListener('click',function(){if(vid.hidden){vid.hidden=false;btn.setAttribute('aria-expanded','true');vid.play();}else{vid.pause();vid.hidden=true;btn.setAttribute('aria-expanded','false');}});})();
+(function(){var btn=document.getElementById('garra24-video-btn'),vid=document.getElementById('garra24-video');if(!btn||!vid)return;btn.addEventListener('click',function(){if(vid.hidden){vid.hidden=false;btn.setAttribute('aria-expanded','true');vid.play();}else{vid.pause();vid.hidden=true;btn.setAttribute('aria-expanded','false');}});})();
 
 
 
